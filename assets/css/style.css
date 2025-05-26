@@ -147,13 +147,13 @@ footer {
     width: 300px;
     height: auto;
     margin: 10px;
-    border: 2px solid #ffcc00; /* Gold border for images */
+    border: 2px solid orangered;
     border-radius: 10px;
     transition: transform 0.3s;
 }
 
 .gallery img:hover {
-    transform: scale(1.05); /* Zoom effect on hover */
+    transform: scale(1.6); /* Zoom effect on hover */
 }
 
 footer {
