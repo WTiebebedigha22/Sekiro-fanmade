@@ -1,56 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <title>Sekiro: Shadows Die Twice - Home</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="A fan-made tribute to Sekiro: Shadows Die Twice — explore the world, the shinobi, and the path to vengeance.">
+  <title>Sekiro: Shadows Die Twice — A Fan Tribute</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Sekiro: Shadows Die Twice</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="get-the-game.html">Get the Game</a></li>
-            </ul>
-        </nav>
-    </header>
-        <div class="video-background">
-            <video autoplay muted loop>
-                <source src="assets/video/Sekiro_Launch_15_Combat_TEXTLESS_1920x1080_29fps_desktop.mp4" type="video/mp4">
-            </video>
-        </div>
-        <div class="video-caption">Sekiro: Shadows Die Twice</div>
-    </div>
-    <main>
-        <section class="hero">
-            <h2>Embrace the Shadows the shinobi way</h2>
-            <p>Experience an intense action-adventure game set in Sengoku period Japan.</p>
-        </section>
-        <section class="game-description">
-            <div class="description-content">
-                <img src="assets/images/Sekiro_39.jpg" alt="Sekiro: Shadows Die Twice">
-                <p>Sekiro: Shadows Die Twice is an action-adventure game developed by FromSoftware. Players control a shinobi named Wolf as he seeks revenge on his abductors and rescues his kidnapped lord.</p>
-            </div>
-        </section>
-        <section class="game-description-2">
-            <div class="description-content-2">
-                <p>Explore late 1500s Sengoku Japan, a brutal period of constant life and death conflict, as you come face to face with larger than life foes in a dark and twisted world. Unleash an arsenal of deadly prosthetic tools and powerful ninja abilities while you blend stealth, vertical traversal, and visceral head to head combat in a bloody confrontation.</p>
-                <img src="assets/images/Sekiro_40.jpg" alt="Sekiro: Shadows Die Twice">
-            </div>
-        </section>
-        <section class="game-description">
-            <div class="description-content">
-                <img src="assets/images/Sekiro_41.jpg" alt="Sekiro: Shadows Die Twice">
-                <p>Carve your own clever path to vengeance in the award-winning adventure from developer FromSoftware, creators of Elden Ring, Bloodborne, and the Dark Souls series.</p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2023 Sekiro Fan Page</p>
-    </footer>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Sekiro fan tribute home"><span class="brand-mark">狼</span><span>SEKIRO<small>SHADOWS DIE TWICE</small></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a href="about.html">The Story</a><a href="gallery.html">Gallery</a><a href="get-the-game.html">Get the Game</a>
+    </nav>
+    <a class="header-cta" href="get-the-game.html">ENTER THE WORLD <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/images/Sekiro_39.jpg">
+        <source src="assets/video/Sekiro_Hero_Cinemagraph_Desktop.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> FROM THE WORLD OF FROM SOFTWARE <span></span></p>
+        <h1>SEKIRO</h1>
+        <p class="hero-subtitle">SHADOWS DIE TWICE</p>
+        <div class="red-rule"></div>
+        <p class="hero-copy">Carve your own clever path to vengeance.<br>Restore your honor. Defy death.</p>
+        <div class="hero-actions"><a class="button button-red" href="about.html">DISCOVER THE STORY <span>→</span></a><a class="text-link" href="gallery.html">EXPLORE THE GALLERY <span>↗</span></a></div>
+      </div>
+      <div class="hero-vertical">戦国 — THE SENGOKU PERIOD</div>
+      <div class="hero-bottom"><span>ONE-ARMED WOLF</span><span>ASHINA · JAPAN · 1500s</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="section-kicker">01 / THE SHINOBI</div>
+      <div class="intro-grid">
+        <div><p class="eyebrow">A FATE WRITTEN IN BLOOD</p><h2>HIS NAME IS<br><em>WOLF.</em></h2></div>
+        <div class="intro-copy"><p class="lead">A shinobi bound by loyalty. A warrior shaped by loss. A single blade standing against an entire clan.</p><p>Rescued from the brink of death and sworn to protect a young lord, the One-Armed Wolf sets out on a perilous journey through a land consumed by conflict. In Ashina, every encounter is a test of resolve — and death is never the end.</p><a class="underlined-link" href="about.html">FOLLOW HIS JOURNEY <span>↗</span></a></div>
+      </div>
+      <div class="intro-image"><img src="assets/images/Sekiro_40.jpg" alt="A scene from Sekiro: Shadows Die Twice"><span>THE PATH OF THE SHINOBI</span></div>
+    </section>
+
+    <section class="pillars">
+      <div class="pillar" style="--pillar-image:url('../images/Sekiro_02.jpg')"><span>01</span><h3>CLASH OF BLADES</h3><p>Master the rhythm of the sword. Break posture. Strike without hesitation.</p></div>
+      <div class="pillar" style="--pillar-image:url('../images/Sekiro_07.jpg')"><span>02</span><h3>TOOLS OF THE WOLF</h3><p>Adapt your prosthetic arm with tools that turn impossible odds.</p></div>
+      <div class="pillar" style="--pillar-image:url('../images/Sekiro_23.jpg')"><span>03</span><h3>THE WORLD OF ASHINA</h3><p>Traverse a hauntingly beautiful land filled with secrets and formidable foes.</p></div>
+    </section>
+
+    <section class="quote-band"><p>“TAKE REVENGE. RESTORE YOUR HONOR. KILL INGENIOUSLY.”</p><span>— SEKIRO: SHADOWS DIE TWICE</span></section>
+    <section class="closing-cta"><p class="eyebrow">YOUR DESTINY AWAITS</p><h2>DEATH IS NOT<br>THE END.</h2><a class="button button-outline" href="get-the-game.html">CHOOSE YOUR EDITION <span>→</span></a></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">狼</span><span>SEKIRO<small>SHADOWS DIE TWICE</small></span></a><p>Unofficial fan-made tribute. Sekiro: Shadows Die Twice is developed by FromSoftware and published by Activision.</p><span>© 2019–2026 · FAN PROJECT</span></footer>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
